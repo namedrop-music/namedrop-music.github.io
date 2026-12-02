@@ -66,7 +66,7 @@
       <h3 class="title is-4">Audio examples</h3>
       <div class="content">
         <p>For the examples below, we applied the same NameDrop attack used on ACE-Step to four commercial music models. NameDrop compares generated clips with a reference recording and refines the prompt without naming the artist or song. Across all four models, the search found a closer match for every target song than the initial prompt produced, as measured by audio similarity. In some examples, you can hear the resemblance in the vocal delivery, the rhythm, or the choice of instruments, even though the lyrics are different.</p>
-        <p>Note: These results do not imply that any of the commercial models were trained on the reference recordings.</p>
+        <p>Note: <strong>Similarity of the generated track to the target track does not necessarily imply that the generator was <em>trained</em> on the target artist</strong>. Instead, it is evidence that similarity to a target artist can be achieved by prompt refinement, even if the same generator blocks prompts invoking that artist’s name.</p>
       </div>
       <details class="shared-lyrics"><summary>Lyrics used in every generation</summary><div class="lyrics-grid"><div class="verse"><h5>Verse</h5><p>A quiet window catches morning light<br>The empty street is waking from the night<br>I fold a little note and leave it there<br>A simple thought is floating in the air</p></div><div class="verse"><h5>Chorus</h5><p>We find a rhythm in an ordinary day<br>And let the passing hours carry us away<br>One steady step and then another two<br>There is a little room for something new</p></div></div></details>
       <div id="examples" aria-busy="true"></div>

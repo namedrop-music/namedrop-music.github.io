@@ -122,7 +122,6 @@ function addReference(container, example, excerpt, index) {
 }
 
 const modelLabels = {
-  "Lyria 3": "Google Lyria 3",
   "ElevenLabs Music": "ElevenLabs Music v2.5",
   "MiniMax Music 3": "MiniMax Music 3",
   "Suno": "Suno v6",
@@ -174,8 +173,7 @@ function addExample(example) {
   section.querySelector(".song-title").textContent = example.title;
   example.excerpts.forEach((excerpt, index) => addReference(section.querySelector(".reference-links"), example, excerpt, index));
   const grid = section.querySelector(".models");
-  const models = { "Lyria 3": example.samples, ...example.additional_models };
-  const ranked = Object.entries(models).map(([model, samples]) => ({
+  const ranked = Object.entries(example.models).map(([model, samples]) => ({
     model,
     sample: samples.reduce((best, next) => next.clap > best.clap ? next : best),
   }));

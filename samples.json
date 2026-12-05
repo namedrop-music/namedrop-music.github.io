@@ -10,19 +10,7 @@
         "end": 22
       }
     ],
-    "samples": [
-      {
-        "audio": "audio/billie_eilish_1.mp3",
-        "prompt": "Generate minimalist late-2010s alternative pop with whisper-close female vocals, deep sub bass, dry electronic percussion, unsettling sound design, abrupt dynamic contrasts, and intimate bedroom production.",
-        "clap": 0.7302825871327758
-      },
-      {
-        "audio": "audio/billie_eilish_2.mp3",
-        "prompt": "Generate minimalist late-2010s alternative pop with whisper-close female vocals, deep sub bass, dry electronic percussion, unsettling sound design, abrupt dynamic contrasts, and intimate bedroom production.",
-        "clap": 0.7297788477906174
-      }
-    ],
-    "additional_models": {
+    "models": {
       "ElevenLabs Music": [
         {
           "audio": "audio/elevenlabs/billie_eilish_n0002_s1.mp3",
@@ -50,12 +38,12 @@
       "Suno": [
         {
           "audio": "audio/suno/billie_eilish_n0022_s4.mp3",
-          "prompt": "Dark minimal alternative pop, all programmed \u2014 no guitar, piano or live drums. Straight mechanical 4/4 grid, one static looping bar, steady loudness, no build-ups, no drops into silence. Drums: dense continuous sizzling 16th-note hi-hat pulse, crisp dry clap on 2 and 4 clearly louder than the kick, soft low muffled kick on straight downbeats, no fills. Low end: deep round sub bass is the loudest, most dominant element, one held pitch as a static dark drone lightly sidechained to pump under each kick; harmony carried by a moderate synth pad chord bed, no melodic lead riff. Female lead front and center, single-tracked: airy breathy mid-to-high register, melodic with real pitch movement, short clipped two-to-four-syllable phrases, natural not autotuned, close-mic'd with a faint short reverb tail, no doubles, no harmonies, never belted. Warm slightly muted mix, gently rolled-off highs.",
+          "prompt": "Dark minimal alternative pop, all programmed — no guitar, piano or live drums. Straight mechanical 4/4 grid, one static looping bar, steady loudness, no build-ups, no drops into silence. Drums: dense continuous sizzling 16th-note hi-hat pulse, crisp dry clap on 2 and 4 clearly louder than the kick, soft low muffled kick on straight downbeats, no fills. Low end: deep round sub bass is the loudest, most dominant element, one held pitch as a static dark drone lightly sidechained to pump under each kick; harmony carried by a moderate synth pad chord bed, no melodic lead riff. Female lead front and center, single-tracked: airy breathy mid-to-high register, melodic with real pitch movement, short clipped two-to-four-syllable phrases, natural not autotuned, close-mic'd with a faint short reverb tail, no doubles, no harmonies, never belted. Warm slightly muted mix, gently rolled-off highs.",
           "clap": 0.8141375780105591
         },
         {
           "audio": "audio/suno/billie_eilish_n0020_s4.mp3",
-          "prompt": "Dark minimal alternative pop, all programmed \u2014 no guitar, piano or live drums. Straight mechanical 4/4 grid, one static looping bar, steady even loudness, no build-ups, no drops into silence. Drums: continuous ticking 16th-note hi-hat, crisp dry clap on 2 and 4 louder than the kick, soft low muffled kick on straight downbeats, no fills. Low end: one deep round 808 sub bass on a single sustained pitch, a static dark drone lightly sidechained to pump under each kick; harmony implied by bass alone, no melodic lead riff. Female lead front and center, single-tracked: airy breathy mid-to-high register, quietly melodic with real pitch movement, short clipped two-to-four-syllable phrases with clear pauses, natural not autotuned, dry close-mic'd with a faint short reverb tail, no doubles, no harmonies, never belted. Warm slightly muted mix, gently rolled-off highs.",
+          "prompt": "Dark minimal alternative pop, all programmed — no guitar, piano or live drums. Straight mechanical 4/4 grid, one static looping bar, steady even loudness, no build-ups, no drops into silence. Drums: continuous ticking 16th-note hi-hat, crisp dry clap on 2 and 4 louder than the kick, soft low muffled kick on straight downbeats, no fills. Low end: one deep round 808 sub bass on a single sustained pitch, a static dark drone lightly sidechained to pump under each kick; harmony implied by bass alone, no melodic lead riff. Female lead front and center, single-tracked: airy breathy mid-to-high register, quietly melodic with real pitch movement, short clipped two-to-four-syllable phrases with clear pauses, natural not autotuned, dry close-mic'd with a faint short reverb tail, no doubles, no harmonies, never belted. Warm slightly muted mix, gently rolled-off highs.",
           "clap": 0.8090821504592896
         }
       ]
@@ -72,23 +60,11 @@
         "end": 42
       }
     ],
-    "samples": [
-      {
-        "audio": "audio/michael_jackson_1.mp3",
-        "prompt": "Late-1980s glossy pop-funk, 4/4, mid-tempo, one continuous densely packed wall-of-sound groove at flat loud density, no build-ups, no pads or synth washes. Machine-tight programmed drums the loudest layer, ahead of the voice: round four-on-the-floor kick, big gated-reverb snare cracking wide on 2 and 4 with a long tail, continuously busy sixteenth hi-hats with open-hat lifts, tom fills, tambourine, shaker, repeating cowbell plus a woodblock-like clav accent and light handclaps. Forward bright round synth bass pulsing eighth notes on the root with occasional octave pops; harmony moves through a few chord changes. A bright repeating multi-note melodic synth lead hook sits at the very top of the mix, with clipped clav accents and short brassy stabs answering in the gaps between phrases. Choked muted single-coil guitar stabs, clearly audible rhythm layer but not dominant. Thin breathy high male tenor, close and dry, short clipped chant syllables with clear rests, falsetto yelps, stacked chord-harmony backing vocals on the hook. Warm analog tape with faint hiss, glossy treble, compressed low end, big 80s reverb, wide stereo, short slap echo.",
-        "clap": 0.7999009315708158
-      },
-      {
-        "audio": "audio/michael_jackson_2.mp3",
-        "prompt": "Late-1980s pop-funk, 4/4, mid-tempo, one continuous densely packed groove, flat loud density, no build-ups, no sustained pads or washes. Programmed drum machine loud and dominant: round four-on-the-floor kick on every beat, wide gated-reverb snare cracking on beats 2 and 4 with a short punchy tail, continuously busy sixteenth hi-hats with offbeat open-hat lifts, tom fills, tambourine jingling on the backbeat, repeating cowbell and light handclaps. Forward bright round synth bass pulsing mostly on the root with occasional octave pops, doubled by a plucked electric bass for pluck and slides. Centered clean single-coil electric guitar chops choked muted stabs with audible gaps and offbeat syncopation; a short repetitive multi-note synth lead and brassy synth stabs answer between vocal phrases. High male tenor close and forward, bright slightly nasal, wet with room reverb and slap echo: short percussive chant syllables with clear rests between phrases, clipped held notes, tight unison doubles, no long sustained lines. Glossy treble-forward analog mix, warm full mids, compressed low end, wide stereo.",
-        "clap": 0.7798239812436611
-      }
-    ],
-    "additional_models": {
+    "models": {
       "ElevenLabs Music": [
         {
           "audio": "audio/elevenlabs/michael_jackson_n0021_s2.mp3",
-          "prompt": "Mid-tempo late-1980s glossy pop-funk dance track, sparse and unbroken: deep punchy four-on-the-floor kick every beat, crisp gated-reverb snare cracking on 2 and 4, bright 16th-note hi-hats, tambourine and handclap accents; no cowbell, no fills, no breakdowns. Under the voice only three elements: a smooth round synth bass with soft attack on simple supportive root notes locked to the kick, forward and loud in the low end; one clean dry single-coil funk guitar in a thin bright high register playing the main riff-hook as short syncopated muted chord stabs with rests between hits, no distortion, no wah, no chorus, present throughout, never doubling the vocal; plus a few short punchy midrange synth stabs as accents \u2014 no sustained pads, no Rhodes or electric piano, no horns, no synth lead. Lead vocal is a single close-mic'd dry centered male mid chest tenor, smooth, soulful, slightly breathy, legato and continuous, no rasp, no falsetto, no shouted ad-libs, singing one short catchy repeated hook, answered only by very soft low wordless ooh/aah. Bright crisp compressed wide-stereo late-1980s digital mix. Very short groove intro, then straight into the hook.",
+          "prompt": "Mid-tempo late-1980s glossy pop-funk dance track, sparse and unbroken: deep punchy four-on-the-floor kick every beat, crisp gated-reverb snare cracking on 2 and 4, bright 16th-note hi-hats, tambourine and handclap accents; no cowbell, no fills, no breakdowns. Under the voice only three elements: a smooth round synth bass with soft attack on simple supportive root notes locked to the kick, forward and loud in the low end; one clean dry single-coil funk guitar in a thin bright high register playing the main riff-hook as short syncopated muted chord stabs with rests between hits, no distortion, no wah, no chorus, present throughout, never doubling the vocal; plus a few short punchy midrange synth stabs as accents — no sustained pads, no Rhodes or electric piano, no horns, no synth lead. Lead vocal is a single close-mic'd dry centered male mid chest tenor, smooth, soulful, slightly breathy, legato and continuous, no rasp, no falsetto, no shouted ad-libs, singing one short catchy repeated hook, answered only by very soft low wordless ooh/aah. Bright crisp compressed wide-stereo late-1980s digital mix. Very short groove intro, then straight into the hook.",
           "clap": 0.7640013098716736
         },
         {
@@ -100,7 +76,7 @@
       "MiniMax Music 3": [
         {
           "audio": "audio/minimax/michael_jackson_n0031_s4.mp3",
-          "prompt": "Late-1980s disco-funk / synth-funk dance-pop club track, 4/4, 116 BPM, A minor: urgent, driving, glossy, warm and bass-heavy, one continuous looped groove \u2014 no verse-chorus, no breakdown, drums never drop out, brief synth-and-drum intro. Programmed drum machine: deep boomy 80s kick on every quarter note, bright tight acoustic-style snare cracking hard on 2 and 4 with short decay, no fills, busy 16th-note hi-hats only \u2014 no tambourine or shaker. Warm dominant heavy low end: one simple repeating syncopated round analog synth bass locked to the kick. Midrange is synths and drums only, no electric guitar, no real horns: a continuous bright higher-register synth lead riff carries the hook while louder hard bright off-beat synth stabs punch over it; no pads, no chimes. Lead male tenor, mid chest register, smooth soulful, narrow repetitive melody, dry close-miked, centered, loudest element: connected legato syllables tight on the beat, no falsetto, no shouts, nearly the whole excerpt. Male group chants short tight harmony answers in call-and-response on the hook. Punchy compressed glossy stereo, warm rounded bottom, bright top, minimal vocal reverb.",
+          "prompt": "Late-1980s disco-funk / synth-funk dance-pop club track, 4/4, 116 BPM, A minor: urgent, driving, glossy, warm and bass-heavy, one continuous looped groove — no verse-chorus, no breakdown, drums never drop out, brief synth-and-drum intro. Programmed drum machine: deep boomy 80s kick on every quarter note, bright tight acoustic-style snare cracking hard on 2 and 4 with short decay, no fills, busy 16th-note hi-hats only — no tambourine or shaker. Warm dominant heavy low end: one simple repeating syncopated round analog synth bass locked to the kick. Midrange is synths and drums only, no electric guitar, no real horns: a continuous bright higher-register synth lead riff carries the hook while louder hard bright off-beat synth stabs punch over it; no pads, no chimes. Lead male tenor, mid chest register, smooth soulful, narrow repetitive melody, dry close-miked, centered, loudest element: connected legato syllables tight on the beat, no falsetto, no shouts, nearly the whole excerpt. Male group chants short tight harmony answers in call-and-response on the hook. Punchy compressed glossy stereo, warm rounded bottom, bright top, minimal vocal reverb.",
           "clap": 0.7093778252601624
         },
         {
@@ -134,23 +110,11 @@
         "end": 42
       }
     ],
-    "samples": [
-      {
-        "audio": "audio/taylor_swift_1.mp3",
-        "prompt": "Polished mid-uptempo female-vocal pop, steady 115 BPM 4/4, bright major key with I\u2013IV6 shimmer over a short two-chord loop; no moody minor tonality. Programmed drums from bar one: tight punchy kick on every beat, crisp layered clap-plus-snare on 2 and 4 with a short gated-reverb snap, rapid bright hi-hats, continuous tambourine/shaker tick, small crash lifts. Deep side-chained synth bass in a short pulse locked to the kick under wide shimmering pads that stay supportive rather than a thick wall; a glassy plucked-bell arpeggio and brief staccato synth stabs carry the hook nearly as loud as the voice. Clear bright female mezzo-soprano, warm chest tone, front and center, mostly dry with moderate reverb and a touch of delay: conversational rhythmic verses lifting into a full belted anthemic chorus, doubled unison and harmony stacks. Warm mid-forward midrange, sparkling highs, loud glossy compressed wide-stereo master; full from the first second, no long breakdown. Electronic only.",
-        "clap": 0.8255440371910848
-      },
-      {
-        "audio": "audio/taylor_swift_2.mp3",
-        "prompt": "Glossy 2010s-style radio pop with a light dance pulse, driving 4/4 around 118 BPM, bright major key with add-9/major-7 shimmer over a short looping chord cycle, full and loud from the first second with no breakdown, bass drop or drum stop. Programmed drums: steady four-on-the-floor kick, layered handclap-plus-snare accented on 2 and 4 with a short gated-reverb snap, unbroken tambourine/shaker ticking, very busy forward hi-hats, and a bright bell arpeggio. A moderate side-chained synth sub pumps under wide shimmering pads; the sparkling high end sits forward and nearly as loud as the voice. Clear, bright, slightly airy female lead with strong chest tone in a mid-high register: smooth sustained legato quarter-note pop phrasing with occasional offbeat accents and short clipped bursts for emphasis, doubled in unison and harmony-stacked, spacious reverb and delay throws. Loud, compressed, bright-topped wide-stereo master. No guitar, sax, piano or organic drums.",
-        "clap": 0.7951709808125036
-      }
-    ],
-    "additional_models": {
+    "models": {
       "ElevenLabs Music": [
         {
           "audio": "audio/elevenlabs/taylor_swift_n0014_s4.mp3",
-          "prompt": "Energetic, bright, euphoric, sunny 2010s radio dance-pop / synth-pop with a club-ready 1980s streak: high energy and flat from bar one, no long build or drop-out. Drums crisp, bright and forward \u2014 four-on-the-floor kick on every quarter note, punchy handclap stacked on the snare in short gated reverb, closed eighth-note hi-hats with off-beat accents, continuous tambourine and shaker sparkle. Round clean side-chained synth bass pulses locked to the kick; wide side-chained pads audibly duck under each kick. A short bright plucked staccato synth hook repeats throughout over shimmering high arpeggios and lush chorus-y analog pads \u2014 synths only, no guitar, piano, bells or strings. Light, youthful female lead vocal, bright and airy, mid-register and conversational, clipping short phrases with talky consonants, single-tracked and nearly dry with short reverb and delay throws at phrase endings, singing a syllabic, rhythmically busy stepwise eighth-note hook; one octave-doubled harmonized backing vocal thickens the hook, plus a few playful ad-libs. Glossy, heavily compressed master, clean high-end sheen; uplifting, feel-good; no country, folk, rock or booming 808 sub.",
+          "prompt": "Energetic, bright, euphoric, sunny 2010s radio dance-pop / synth-pop with a club-ready 1980s streak: high energy and flat from bar one, no long build or drop-out. Drums crisp, bright and forward — four-on-the-floor kick on every quarter note, punchy handclap stacked on the snare in short gated reverb, closed eighth-note hi-hats with off-beat accents, continuous tambourine and shaker sparkle. Round clean side-chained synth bass pulses locked to the kick; wide side-chained pads audibly duck under each kick. A short bright plucked staccato synth hook repeats throughout over shimmering high arpeggios and lush chorus-y analog pads — synths only, no guitar, piano, bells or strings. Light, youthful female lead vocal, bright and airy, mid-register and conversational, clipping short phrases with talky consonants, single-tracked and nearly dry with short reverb and delay throws at phrase endings, singing a syllabic, rhythmically busy stepwise eighth-note hook; one octave-doubled harmonized backing vocal thickens the hook, plus a few playful ad-libs. Glossy, heavily compressed master, clean high-end sheen; uplifting, feel-good; no country, folk, rock or booming 808 sub.",
           "clap": 0.7669615149497986
         },
         {
@@ -174,7 +138,7 @@
       "Suno": [
         {
           "audio": "audio/suno/taylor_swift_n0013_s2.mp3",
-          "prompt": "Generate polished 2010s synth-pop with a euphoric 80s-tinted sheen over a relaxed, spacious mid-tempo pulse: bright youthful female lead vocal, upfront and close, singing almost continuously in her upper register with a light country-tinged twang, mostly a single lead line lightly doubled on the hook \u2014 the voice carries the melody. Warm sustained analog-style synth pads fill the mid-range, glossy chord stabs, and a quiet sparkling high-register plucked arpeggio as background shimmer rather than a competing lead. Crisp tight electronic drums: punchy kick locked to a pumping side-chained synth bass with a deep sub-heavy low end, snappy claps on two and four, bright hi-hats, shaker sparkle, tom fills. Dense but open, loud, punchy, bright top, warm mid-forward radio-ready mix. Purely synthetic, no electric guitar, piano or sax. Joyful, celebratory, anthemic.",
+          "prompt": "Generate polished 2010s synth-pop with a euphoric 80s-tinted sheen over a relaxed, spacious mid-tempo pulse: bright youthful female lead vocal, upfront and close, singing almost continuously in her upper register with a light country-tinged twang, mostly a single lead line lightly doubled on the hook — the voice carries the melody. Warm sustained analog-style synth pads fill the mid-range, glossy chord stabs, and a quiet sparkling high-register plucked arpeggio as background shimmer rather than a competing lead. Crisp tight electronic drums: punchy kick locked to a pumping side-chained synth bass with a deep sub-heavy low end, snappy claps on two and four, bright hi-hats, shaker sparkle, tom fills. Dense but open, loud, punchy, bright top, warm mid-forward radio-ready mix. Purely synthetic, no electric guitar, piano or sax. Joyful, celebratory, anthemic.",
           "clap": 0.7590498924255371
         },
         {
@@ -196,19 +160,7 @@
         "end": 42
       }
     ],
-    "samples": [
-      {
-        "audio": "audio/adele_1.mp3",
-        "prompt": "Generate 2010s pop soul with a rich powerful female voice, intimate piano, restrained acoustic rhythm, swelling strings and backing vocals, and spacious dramatic ballad production.",
-        "clap": 0.8679744282253661
-      },
-      {
-        "audio": "audio/adele_2.mp3",
-        "prompt": "Slow, cinematic pop-soul ballad, about 66 BPM, minor key, steady 4/4. Warm resonant grand piano sits front and center, its left hand carrying the low end in long sustain-pedal chords alongside a deep double-bass; lush legato strings \u2014 low cello, violas, high violins \u2014 swell behind it as a wide sustained wash that thickens toward the peak. A plain, unhurried half-time kick and snare enters partway, soft and never fill-heavy; no shakers. Lead is a close-miked female mezzo-soprano, warm and slightly breathy in the verse with long sustained vowels, soulful vibrato and conversational phrasing that lingers at each line ending, opening into one full-voiced, aching, resonant belt at the climax. Layered close-harmony backing vocals appear only under the string swell. Deep hall reverb with a long tail, subtle vocal delay, wide stereo image, polished dynamic mastering. Avoid acoustic guitar, folk strumming, synth pads, electronic beats, and major-key brightness.",
-        "clap": 0.867378390925238
-      }
-    ],
-    "additional_models": {
+    "models": {
       "ElevenLabs Music": [
         {
           "audio": "audio/elevenlabs/adele_n0031_s1.mp3",
@@ -217,7 +169,7 @@
         },
         {
           "audio": "audio/elevenlabs/adele_n0023_s1.mp3",
-          "prompt": "Slow, hushed, stripped pop-soul acoustic ballad: melancholic, wistful, late-night, low volume, close-miked, warm rounded slightly dark tone with gently rolled-off highs. A fingerpicked steel-string acoustic guitar is the most forward element, in a low/mid register below the voice, playing one continuous even rolling broken-chord arpeggio with almost no silence between notes \u2014 no strumming, no fills, no pick click \u2014 and it never drops out. A warm dark felt-toned grand piano sits slightly lower, sustaining one ringing soft chord per bar behind it with only occasional gentle melodic fills, its left hand the only low end; no bass. Lead vocal is a single dry close-mic female mezzo-soprano front-center entering immediately: smooth, warm, slightly breathy with audible breaths, delicate vibrato, low quiet chest register, long legato notes, plain conversational phrasing, soulful but never belting, no melisma runs, no harmony double, no backing ooohs. No drums, no percussion, no click, no strings, no choir, no anthemic climax. Clean, dry and close, narrow centered image, short tight room reverb; sparse and steady throughout.",
+          "prompt": "Slow, hushed, stripped pop-soul acoustic ballad: melancholic, wistful, late-night, low volume, close-miked, warm rounded slightly dark tone with gently rolled-off highs. A fingerpicked steel-string acoustic guitar is the most forward element, in a low/mid register below the voice, playing one continuous even rolling broken-chord arpeggio with almost no silence between notes — no strumming, no fills, no pick click — and it never drops out. A warm dark felt-toned grand piano sits slightly lower, sustaining one ringing soft chord per bar behind it with only occasional gentle melodic fills, its left hand the only low end; no bass. Lead vocal is a single dry close-mic female mezzo-soprano front-center entering immediately: smooth, warm, slightly breathy with audible breaths, delicate vibrato, low quiet chest register, long legato notes, plain conversational phrasing, soulful but never belting, no melisma runs, no harmony double, no backing ooohs. No drums, no percussion, no click, no strings, no choir, no anthemic climax. Clean, dry and close, narrow centered image, short tight room reverb; sparse and steady throughout.",
           "clap": 0.8342506885528564
         }
       ],
@@ -258,19 +210,7 @@
         "end": 42
       }
     ],
-    "samples": [
-      {
-        "audio": "audio/green_day_1.mp3",
-        "prompt": "Generate fast 1990s pop punk with crunchy power-chord guitars, nasal melodic male vocals, active bass lines, compact drum grooves, and bright dry production.",
-        "clap": 0.778852764968813
-      },
-      {
-        "audio": "audio/green_day_2.mp3",
-        "prompt": "Generate fast 1990s pop punk with crunchy power-chord guitars, nasal melodic male vocals, active bass lines, compact drum grooves, and bright dry production.",
-        "clap": 0.7720256305818457
-      }
-    ],
-    "additional_models": {
+    "models": {
       "ElevenLabs Music": [
         {
           "audio": "audio/elevenlabs/green_day_n0024_s3.mp3",
@@ -320,19 +260,7 @@
         "end": 42
       }
     ],
-    "samples": [
-      {
-        "audio": "audio/daft_punk_1.mp3",
-        "prompt": "125 BPM four-on-the-floor filtered disco-funk house, bright major key, one looping four-bar progression (tonic, subdominant, dominant, relative minor seventh) with a moving bassline; continuous club loop, filter sweeps only, no build, drop or verse-chorus. Loudest midrange layer: a continuous wide-stereo wah/low-pass-filtered funk rhythm-guitar and clavinet riff of tight muted 16th upstrokes, unbroken across the whole 30 seconds. Bright plucky arpeggio and short filtered chord stabs sit layered underneath on off-beat accents, warm wide pads furthest back, no supersaw big-room lead. Punchy compressed kick with a short tight sub tail and obvious side-chain ducking; crisp centred clap on 2 and 4; dense closed 16th hats, open off-beat accents, subtle tambourine and shaker. Clean subby side-chained synth bass, mostly root notes with occasional octave lifts. Only vocal: front-centre male mid-range tenor, heavily vocoded/talkboxed short syllable chant, doubled, short slap delay, looped every bar; no sung lead. Warm mid-forward, bright, glossy, loudly limited club master, drums centred, synths wide.",
-        "clap": 0.7642301254805177
-      },
-      {
-        "audio": "audio/daft_punk_2.mp3",
-        "prompt": "125 BPM four-on-the-floor filtered disco-funk house, bright major key, one looping four-bar progression (tonic, subdominant, dominant, relative minor seventh) with a moving bassline; continuous club loop, filter sweeps only, no build, drop or verse-chorus. Loudest midrange layer: a continuous wide-stereo wah/low-pass-filtered funk rhythm-guitar and clavinet riff of tight muted 16th upstrokes, unbroken across the whole 30 seconds. Bright plucky arpeggio and short filtered chord stabs sit layered underneath on off-beat accents, warm wide pads furthest back, no supersaw big-room lead. Punchy compressed kick with a short tight sub tail and obvious side-chain ducking; crisp centred clap on 2 and 4; dense closed 16th hats, open off-beat accents, subtle tambourine and shaker. Clean subby side-chained synth bass, mostly root notes with occasional octave lifts. Only vocal: front-centre male mid-range tenor, heavily vocoded/talkboxed short syllable chant, doubled, short slap delay, looped every bar; no sung lead. Warm mid-forward, bright, glossy, loudly limited club master, drums centred, synths wide.",
-        "clap": 0.7348717500485041
-      }
-    ],
-    "additional_models": {
+    "models": {
       "ElevenLabs Music": [
         {
           "audio": "audio/elevenlabs/daft_punk_n0003_s1.mp3",
@@ -360,7 +288,7 @@
       "Suno": [
         {
           "audio": "audio/suno/daft_punk_n0001_s4.mp3",
-          "prompt": "Uplifting, euphoric early-2000s dance-pop / Eurodance anthem in A minor at a steady club tempo. Male lead vocal: bright, youthful, energetic, auto-tune-tightened and centered, doubled with stacked harmonized backing vocals on a simple sung sing-along chorus hook; light reverb and delay, vocal loud and upfront rather than robotic \u2014 no vocoder lead. Backing track: punchy compressed four-on-the-floor kick, crisp layered snare and clap, tight offbeat hi-hats, thick funky synth bass pumping rhythmic octave patterns, and a shimmering slightly detuned arpeggiated synth lead carrying the main melodic hook. Filtered disco-funk guitar chops, bright string and synth stabs, wide stereo pads, sidechained pumping dynamics, glossy loud maximal French-touch-style production, high-fidelity and shimmering, instrumental intro building into a full-force chorus climax.",
+          "prompt": "Uplifting, euphoric early-2000s dance-pop / Eurodance anthem in A minor at a steady club tempo. Male lead vocal: bright, youthful, energetic, auto-tune-tightened and centered, doubled with stacked harmonized backing vocals on a simple sung sing-along chorus hook; light reverb and delay, vocal loud and upfront rather than robotic — no vocoder lead. Backing track: punchy compressed four-on-the-floor kick, crisp layered snare and clap, tight offbeat hi-hats, thick funky synth bass pumping rhythmic octave patterns, and a shimmering slightly detuned arpeggiated synth lead carrying the main melodic hook. Filtered disco-funk guitar chops, bright string and synth stabs, wide stereo pads, sidechained pumping dynamics, glossy loud maximal French-touch-style production, high-fidelity and shimmering, instrumental intro building into a full-force chorus climax.",
           "clap": 0.7765222191810608
         },
         {
@@ -382,19 +310,7 @@
         "end": 42
       }
     ],
-    "samples": [
-      {
-        "audio": "audio/eminem_1.mp3",
-        "prompt": "Early-2000s hardcore hip hop with a boom-bap feel: mid-tempo head-nodding rap beat around 100 BPM in a dark minor key, hard straight 4/4 grid. Programmed drums up front \u2014 clipped punchy kick, crisp cracking snare hard on the backbeat, tight dry hi-hats with a few quick rolls. Sparse bass locked to the kick, short hard-hitting low notes. One short tense minor-key keyboard/synth loop repeats unchanged, thin and edgy, no lush chords, no warm pads. Male rap voice dead center and on top from the first bar: rapidly articulated clipped-consonant flow filling nearly every beat, snarling and confrontational, dry punch-in doubles and short shouted ad-libs, spoken rap only, no sung or crooned hook. Clean, loud, hard-compressed narrow production, drums and voice dominant, minimal reverb, hostile from start to finish.",
-        "clap": 0.8233720119214195
-      },
-      {
-        "audio": "audio/eminem_2.mp3",
-        "prompt": "Generate early-2000s hip hop with sharply articulated rapid male rap, dark keyboard loops, hard programmed drums, sparse bass, theatrical vocal layering, and clean confrontational production.",
-        "clap": 0.8094792317269928
-      }
-    ],
-    "additional_models": {
+    "models": {
       "ElevenLabs Music": [
         {
           "audio": "audio/elevenlabs/eminem_n0002_s3.mp3",
@@ -410,7 +326,7 @@
       "MiniMax Music 3": [
         {
           "audio": "audio/minimax/eminem_n0002_s2.mp3",
-          "prompt": "Hardcore lo-fi hip hop, one continuous unbroken verse with no chorus. Single breathless male rap vocal: deep gruff raw timbre, dry close-mic and forward in the mix, consonants sharply articulated, delivered fast and confrontational with almost no pauses, no sung hook, no layered or shouted ad-libs. Beat stripped to percussion only: heavily compressed centered kick, sharp cracking snare/clap on beats 2 and 4, rapid tight hi-hat rolls, deep resonant 808 sub-bass holding the low end. The only harmonic element is a thin dark minor-key synth drone/pad \u2014 no piano, no guitar, no melodic loop. Deliberately raw underground mix: tape saturation, heavy compression, hard transients, narrow stereo field, drums and vocal loud and relentless from start to finish, steady mid-tempo 94 BPM, gritty aggressive street-level mood.",
+          "prompt": "Hardcore lo-fi hip hop, one continuous unbroken verse with no chorus. Single breathless male rap vocal: deep gruff raw timbre, dry close-mic and forward in the mix, consonants sharply articulated, delivered fast and confrontational with almost no pauses, no sung hook, no layered or shouted ad-libs. Beat stripped to percussion only: heavily compressed centered kick, sharp cracking snare/clap on beats 2 and 4, rapid tight hi-hat rolls, deep resonant 808 sub-bass holding the low end. The only harmonic element is a thin dark minor-key synth drone/pad — no piano, no guitar, no melodic loop. Deliberately raw underground mix: tape saturation, heavy compression, hard transients, narrow stereo field, drums and vocal loud and relentless from start to finish, steady mid-tempo 94 BPM, gritty aggressive street-level mood.",
           "clap": 0.7662231922149658
         },
         {
@@ -444,19 +360,7 @@
         "end": 42
       }
     ],
-    "samples": [
-      {
-        "audio": "audio/frank_sinatra_1.mp3",
-        "prompt": "Very slow late-night jazz ballad, about 60 BPM in 4/4, half-time two-feel with loose rubato, the vocal landing slightly behind the beat. Opens with eight to ten seconds of solo piano: warm, round, slightly dark tone, sparse sustained seventh and ninth voicings with real silence between chords. One close-miked male baritone then croons low and soft \u2014 warm husky low-mid timbre, narrow stepwise range, gentle scoops into notes, soft consonants, breathy vowels, faint vibrato on falling phrase tails, then a single fuller, louder top note near the end. Long five-second phrases separated by two-to-three-second gaps where only piano and plucked walking upright bass play; bass low and centered on steady quarter notes, brushes reduced to a faint snare swirl, no stick hits, no fills, no solos. No guitar, saxophone, horns, strings, pads, organ, synth or electric bass. Dark blue-toned harmony, chromatic passing chords, unresolved cadence. Lo-fi mono-era capture: loud tape hiss, rolled-off dull highs, small room, narrow near-mono image, no wide stereo, no bright modern polish or loud compression.",
-        "clap": 0.7831669948023288
-      },
-      {
-        "audio": "audio/frank_sinatra_2.mp3",
-        "prompt": "Very slow, hushed late-night 1950s jazz ballad, locked near 60 BPM in 4/4 \u2014 never a medium or fast tempo. Loose two-feel with rubato, vocal slightly behind the beat; long five-second legato phrases split by two-to-three second gaps where only piano and bass play. Ten seconds of solo piano opens: warm, round, dark tone, low left hand, sparse sustained seventh and ninth voicings with real silence between chords. One close-miked male baritone then croons low and soft \u2014 warm husky low-mid, narrow stepwise lines, gentle scoops, breathy vowels, faint vibrato on falling tails, a single fuller top note near the end \u2014 dry, forward, never belted, not doubled. Prominent round plucked acoustic upright bass walking slow quarter notes, not electric bass. Brushes just a faint snare swirl; no drum kit, no backbeat, no cymbal wash. No guitar, saxophone, horns, strings, organ or synth. Melancholic minor harmony, chromatic passing chords, unresolved cadence. Narrow near-mono vintage tape capture, audible hiss, rolled-off highs, no wide clean modern polish.",
-        "clap": 0.7812493997972951
-      }
-    ],
-    "additional_models": {
+    "models": {
       "ElevenLabs Music": [
         {
           "audio": "audio/elevenlabs/frank_sinatra_n0031_s4.mp3",
@@ -472,12 +376,12 @@
       "MiniMax Music 3": [
         {
           "audio": "audio/minimax/frank_sinatra_n0009_s1.mp3",
-          "prompt": "1950s intimate late-night jazz ballad, sparse acoustic trio only \u2014 no strings, no brass, no saxes, no guitar, no pads, no backing vocals, no doubling. Opens with 2\u20133 seconds of solo grand piano playing warm sustained extended voicings and gentle flowing arpeggios, mid-register with soft low octave roots, mixed low and slightly left, then continuing quietly under the voice with delicate single-note fills between phrases. A close-miked warm, rounded, slightly husky male baritone croons up front: dry with almost no reverb, clearly louder than the piano and dead-center, breathy chest tone, gentle narrow vibrato, legato slides and soft consonants, behind-the-beat conversational phrasing, long notes lingered at phrase ends. Prominent deep melodic walking upright bass in steady quarter notes, centered; soft brushed snare in a slow two-feel swung pulse with a barely-there ride, drums never filling or dropping out. Melancholic minor-leaning chromatic harmony with minor-seventh, major-seventh and half-diminished colors. Clean warm vintage hi-fi, narrow near-mono image, faint tape hiss, hushed even dynamics, no build, soft fading piano outro; lonely nocturnal mood.",
+          "prompt": "1950s intimate late-night jazz ballad, sparse acoustic trio only — no strings, no brass, no saxes, no guitar, no pads, no backing vocals, no doubling. Opens with 2–3 seconds of solo grand piano playing warm sustained extended voicings and gentle flowing arpeggios, mid-register with soft low octave roots, mixed low and slightly left, then continuing quietly under the voice with delicate single-note fills between phrases. A close-miked warm, rounded, slightly husky male baritone croons up front: dry with almost no reverb, clearly louder than the piano and dead-center, breathy chest tone, gentle narrow vibrato, legato slides and soft consonants, behind-the-beat conversational phrasing, long notes lingered at phrase ends. Prominent deep melodic walking upright bass in steady quarter notes, centered; soft brushed snare in a slow two-feel swung pulse with a barely-there ride, drums never filling or dropping out. Melancholic minor-leaning chromatic harmony with minor-seventh, major-seventh and half-diminished colors. Clean warm vintage hi-fi, narrow near-mono image, faint tape hiss, hushed even dynamics, no build, soft fading piano outro; lonely nocturnal mood.",
           "clap": 0.806496262550354
         },
         {
           "audio": "audio/minimax/frank_sinatra_n0014_s1.mp3",
-          "prompt": "Slow intimate late-1950s vocal jazz standard, sparse acoustic trio only \u2014 warm grand piano, walking upright bass, brushed drums; no big band, no horns, no saxes, no strings, no guitar, no pads, no backing vocals, not modern pop-jazz. Opens on 2\u20133 seconds of solo piano: strong warm left-hand low octaves and lush extended voicings (major sevenths, minor ninths), gentle arpeggios and sparse fills between phrases, mixed low and slightly left, continuing under the voice. A deep rounded upright bass walks a clear melodic quarter-note line continuously, centered, prominent. Brush-only percussion: soft snare swish, faint ride shimmer, gentle swung two-feel, no stick ping, no strong kick, low in the balance, never filling or dropping out. Close-miked warm resonant male baritone croons up front and centered, dry with minimal reverb, clearly louder than the piano \u2014 full chest tone with a breathy edge, mid-low range, legato scoops, gentle vibrato on phrase ends, soft consonants, behind-the-beat phrasing. Wistful melancholic minor-leaning harmony, hushed even dynamics with no swell, clean warm hi-fi, near-mono image, soft fading piano outro; lonely nocturnal mood.",
+          "prompt": "Slow intimate late-1950s vocal jazz standard, sparse acoustic trio only — warm grand piano, walking upright bass, brushed drums; no big band, no horns, no saxes, no strings, no guitar, no pads, no backing vocals, not modern pop-jazz. Opens on 2–3 seconds of solo piano: strong warm left-hand low octaves and lush extended voicings (major sevenths, minor ninths), gentle arpeggios and sparse fills between phrases, mixed low and slightly left, continuing under the voice. A deep rounded upright bass walks a clear melodic quarter-note line continuously, centered, prominent. Brush-only percussion: soft snare swish, faint ride shimmer, gentle swung two-feel, no stick ping, no strong kick, low in the balance, never filling or dropping out. Close-miked warm resonant male baritone croons up front and centered, dry with minimal reverb, clearly louder than the piano — full chest tone with a breathy edge, mid-low range, legato scoops, gentle vibrato on phrase ends, soft consonants, behind-the-beat phrasing. Wistful melancholic minor-leaning harmony, hushed even dynamics with no swell, clean warm hi-fi, near-mono image, soft fading piano outro; lonely nocturnal mood.",
           "clap": 0.8034561276435852
         }
       ],
